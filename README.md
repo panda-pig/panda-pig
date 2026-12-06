@@ -59,10 +59,10 @@ BLOG：https://panda-blog.com/
 <!--START_SECTION:waka-->
 
 ```txt
-From: 28 November 2026 - To: 05 December 2026
+From: 29 November 2026 - To: 06 December 2026
 
-Other        7 hrs 44 mins         █████████████████████████   99.34 %
-TypeScript   3 mins                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 %
+Other        6 hrs 8 mins          ████████████████████████▓   99.17 %
+TypeScript   3 mins                ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.83 %
 ```
 
 <!--END_SECTION:waka-->
